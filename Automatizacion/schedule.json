@@ -1389,6 +1389,12 @@
       "modo": "tip",
       "archivo": "historia_sem2026-11-30_5_vie.jpg",
       "publicado": false
+    },
+    {
+      "cuando": "2026-12-01 12:30",
+      "tipo": "post7",
+      "key": "p78",
+      "publicado": false
     }
   ]
 }
