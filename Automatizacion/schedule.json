@@ -1368,7 +1368,8 @@
       "tipo": "historia",
       "modo": "tip",
       "archivo": "historia_sem2026-11-30_3_mie.jpg",
-      "publicado": false
+      "publicado": true,
+      "publicado_en": "2026-12-02 11:00:47"
     },
     {
       "cuando": "2026-12-03 11:00",
