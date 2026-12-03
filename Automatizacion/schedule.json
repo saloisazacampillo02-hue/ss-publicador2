@@ -1394,7 +1394,8 @@
       "cuando": "2026-12-01 12:30",
       "tipo": "post7",
       "key": "p78",
-      "publicado": false
+      "publicado": true,
+      "publicado_en": "2026-12-03 11:45:50"
     }
   ]
 }
