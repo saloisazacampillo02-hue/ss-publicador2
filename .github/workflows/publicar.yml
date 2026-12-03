@@ -39,15 +39,6 @@ jobs:
       - name: Publicar lo pendiente y vencido
         run: python Automatizacion/run_scheduled.py
 
-      - name: Publicar videos en TikTok
-        if: always()
-        env:
-          TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
-          TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
-          TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
-          GH_SECRETS_PAT: ${{ secrets.GH_SECRETS_PAT }}
-        run: python Automatizacion/tiktok_publish.py
-
       - name: Guardar el estado (solo schedule.json)
         if: always()
         run: |
