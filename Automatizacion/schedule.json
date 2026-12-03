@@ -1378,9 +1378,10 @@
       "tipo": "historia",
       "modo": "tip",
       "archivo": "historia_sem2026-11-30_4_jue.jpg",
-      "publicado": false,
+      "publicado": true,
       "intentos": 1,
-      "ultimo_error": "2026-12-03 11:00 \n❌ Error HTTP 400: {\"error\":{\"message\":\"The requested resource does not exist\",\"type\":\"OAuthException\",\"code\":24,\"error_subcode\":2207006,\"is_transient\":false,\"error_user_title\":\"Media Not Found\",\"error_user_msg\":\"The media with 17,916,452,622,589,041 cannot be found.\",\"fbtrace_id\":\"A15nA4d2uiOZiPOcF"
+      "ultimo_error": "2026-12-03 11:00 \n❌ Error HTTP 400: {\"error\":{\"message\":\"The requested resource does not exist\",\"type\":\"OAuthException\",\"code\":24,\"error_subcode\":2207006,\"is_transient\":false,\"error_user_title\":\"Media Not Found\",\"error_user_msg\":\"The media with 17,916,452,622,589,041 cannot be found.\",\"fbtrace_id\":\"A15nA4d2uiOZiPOcF",
+      "publicado_en": "2026-12-03 11:15:41"
     },
     {
       "cuando": "2026-12-04 11:00",
