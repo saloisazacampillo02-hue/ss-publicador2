@@ -1349,7 +1349,8 @@
       "cuando": "2026-12-04 16:00",
       "tipo": "post7",
       "key": "p77",
-      "publicado": false
+      "publicado": true,
+      "publicado_en": "2026-12-04 16:00:40"
     },
     {
       "cuando": "2026-11-30 20:00",
