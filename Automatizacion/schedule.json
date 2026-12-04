@@ -1342,7 +1342,8 @@
       "cuando": "2026-12-04 10:00",
       "tipo": "post7",
       "key": "p76",
-      "publicado": false
+      "publicado": true,
+      "publicado_en": "2026-12-04 10:00:56"
     },
     {
       "cuando": "2026-12-04 16:00",
