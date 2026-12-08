@@ -1471,7 +1471,8 @@
       "tipo": "historia",
       "modo": "tip",
       "archivo": "historia_sem2026-12-07_2_mar.jpg",
-      "publicado": false
+      "publicado": true,
+      "publicado_en": "2026-12-08 11:00:28"
     },
     {
       "cuando": "2026-12-09 11:00",
