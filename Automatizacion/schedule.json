@@ -1401,6 +1401,95 @@
       "key": "p78",
       "publicado": true,
       "publicado_en": "2026-12-03 11:45:50"
+    },
+    {
+      "cuando": "2026-12-07 21:30",
+      "tipo": "post7",
+      "key": "p79",
+      "publicado": false
+    },
+    {
+      "cuando": "2026-12-08 10:00",
+      "tipo": "post7",
+      "key": "p80",
+      "publicado": false
+    },
+    {
+      "cuando": "2026-12-08 16:00",
+      "tipo": "post7",
+      "key": "p81",
+      "publicado": false
+    },
+    {
+      "cuando": "2026-12-09 10:00",
+      "tipo": "post7",
+      "key": "p82",
+      "publicado": false
+    },
+    {
+      "cuando": "2026-12-09 16:00",
+      "tipo": "post7",
+      "key": "p83",
+      "publicado": false
+    },
+    {
+      "cuando": "2026-12-10 10:00",
+      "tipo": "post7",
+      "key": "p84",
+      "publicado": false
+    },
+    {
+      "cuando": "2026-12-10 16:00",
+      "tipo": "post7",
+      "key": "p85",
+      "publicado": false
+    },
+    {
+      "cuando": "2026-12-11 10:00",
+      "tipo": "post7",
+      "key": "p86",
+      "publicado": false
+    },
+    {
+      "cuando": "2026-12-11 16:00",
+      "tipo": "post7",
+      "key": "p87",
+      "publicado": false
+    },
+    {
+      "cuando": "2026-12-07 21:00",
+      "tipo": "historia",
+      "modo": "tip",
+      "archivo": "historia_sem2026-12-07_1_lun.jpg",
+      "publicado": false
+    },
+    {
+      "cuando": "2026-12-08 11:00",
+      "tipo": "historia",
+      "modo": "tip",
+      "archivo": "historia_sem2026-12-07_2_mar.jpg",
+      "publicado": false
+    },
+    {
+      "cuando": "2026-12-09 11:00",
+      "tipo": "historia",
+      "modo": "tip",
+      "archivo": "historia_sem2026-12-07_3_mie.jpg",
+      "publicado": false
+    },
+    {
+      "cuando": "2026-12-10 11:00",
+      "tipo": "historia",
+      "modo": "tip",
+      "archivo": "historia_sem2026-12-07_4_jue.jpg",
+      "publicado": false
+    },
+    {
+      "cuando": "2026-12-11 11:00",
+      "tipo": "historia",
+      "modo": "tip",
+      "archivo": "historia_sem2026-12-07_5_vie.jpg",
+      "publicado": false
     }
   ]
 }
