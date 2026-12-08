@@ -1406,7 +1406,8 @@
       "cuando": "2026-12-07 21:30",
       "tipo": "post7",
       "key": "p79",
-      "publicado": false
+      "publicado": true,
+      "publicado_en": "2026-12-07 22:30:40"
     },
     {
       "cuando": "2026-12-08 10:00",
@@ -1461,7 +1462,8 @@
       "tipo": "historia",
       "modo": "tip",
       "archivo": "historia_sem2026-12-07_1_lun.jpg",
-      "publicado": false
+      "publicado": true,
+      "publicado_en": "2026-12-07 22:30:40"
     },
     {
       "cuando": "2026-12-08 11:00",
