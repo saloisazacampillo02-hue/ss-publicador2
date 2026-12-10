@@ -1441,7 +1441,8 @@
       "cuando": "2026-12-10 10:00",
       "tipo": "post7",
       "key": "p84",
-      "publicado": false
+      "publicado": true,
+      "publicado_en": "2026-12-10 10:00:44"
     },
     {
       "cuando": "2026-12-10 16:00",
