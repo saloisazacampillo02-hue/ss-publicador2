@@ -1491,7 +1491,8 @@
       "tipo": "historia",
       "modo": "tip",
       "archivo": "historia_sem2026-12-07_4_jue.jpg",
-      "publicado": false
+      "publicado": true,
+      "publicado_en": "2026-12-10 11:00:27"
     },
     {
       "cuando": "2026-12-11 11:00",
