@@ -83,7 +83,14 @@ def main():
                         caption = piece["caption"] + "\n\n" + hashtags
                         paths = [str(x) for x in imgs]
                         if "Reel" in fmt:
-                            prueba = piece.get("prueba")
+                            # Reel de prueba (regla de Salo, 2026-12-15): si la pieza trae "prueba"
+                            # se respeta (False = reel normal); si no, los reels de Alcance que no son
+                            # de la serie ¿Eso Es Legal, Jefe? salen como reel de prueba automático.
+                            if "prueba" in piece:
+                                prueba = piece["prueba"]
+                            else:
+                                serie = "eso es legal, jefe" in (piece.get("caption", "") + piece.get("gancho", "")).lower()
+                                prueba = piece.get("cubo") == "Alcance" and not serie
                             if prueba is True: prueba = "SS_PERFORMANCE"
                             mp.publish_reel(env, paths[0], caption, prueba or None)
                         elif "Imagen" in fmt:
