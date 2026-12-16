@@ -83,7 +83,9 @@ def main():
                         caption = piece["caption"] + "\n\n" + hashtags
                         paths = [str(x) for x in imgs]
                         if "Reel" in fmt:
-                            mp.publish_reel(env, paths[0], caption)
+                            prueba = piece.get("prueba")
+                            if prueba is True: prueba = "SS_PERFORMANCE"
+                            mp.publish_reel(env, paths[0], caption, prueba or None)
                         elif "Imagen" in fmt:
                             mp.publish_image(env, paths[0], caption)
                         else:

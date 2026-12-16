@@ -267,10 +267,14 @@ def publish_piece2(env, data, key, images=None):
 
 HISTORIAS = PIEZAS / "historias"
 
-def ig_reel(ig_id, token, video_url, caption):
-    r = http_json(f"{IG_HOST}/{GV}/{ig_id}/media",
-                  {"media_type": "REELS", "video_url": video_url,
-                   "caption": caption, "access_token": token})
+def ig_reel(ig_id, token, video_url, caption, prueba=None):
+    """prueba: None (reel normal) o la estrategia de un reel de prueba:
+    "SS_PERFORMANCE" (Instagram lo pasa a seguidores si le va bien) o "MANUAL"."""
+    data = {"media_type": "REELS", "video_url": video_url,
+            "caption": caption, "access_token": token}
+    if prueba:
+        data["trial_params"] = json.dumps({"graduation_strategy": prueba})
+    r = http_json(f"{IG_HOST}/{GV}/{ig_id}/media", data)
     return r["id"]
 
 def publish_carousel(env, images, caption):
@@ -308,12 +312,20 @@ def publish_image(env, image, caption):
         except Exception as e: print(f"ℹ️  Facebook omitido: {e}")
     return media_id
 
-def publish_reel(env, video_path, caption):
-    """Reel sin rostro (video 9:16). El audio se agrega luego en Instagram."""
+def publish_reel(env, video_path, caption, prueba=None):
+    """Reel sin rostro (video 9:16). El audio se agrega luego en Instagram.
+    prueba: si viene ("SS_PERFORMANCE" o "MANUAL"), se publica como reel de prueba
+    (primero solo para no seguidores). Si Instagram rechaza la opción, se publica normal."""
     ig_id = env["IG_USER_ID"]; token = env["IG_ACCESS_TOKEN"]
-    print(f"\n=== Reel ===")
+    print(f"\n=== Reel{' de prueba (' + prueba + ')' if prueba else ''} ===")
     url = upload_public(video_path)
-    cont = ig_reel(ig_id, token, url, caption)
+    try:
+        cont = ig_reel(ig_id, token, url, caption, prueba)
+    except (Exception, SystemExit) as e:
+        if not prueba:
+            raise
+        print(f"ℹ️  Instagram no aceptó el reel de prueba ({e}); se publica como reel normal.")
+        cont = ig_reel(ig_id, token, url, caption)
     ig_wait_ready(token, cont, timeout=300)   # el video tarda más en procesar
     media_id = ig_publish(ig_id, token, cont)
     print(f"✅ Instagram (reel) media_id={media_id}")
