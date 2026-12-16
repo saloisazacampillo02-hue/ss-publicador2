@@ -1585,7 +1585,8 @@
       "tipo": "historia",
       "modo": "tip",
       "archivo": "historia_sem2026-12-14_1_mie.jpg",
-      "publicado": false
+      "publicado": true,
+      "publicado_en": "2026-12-16 11:00:33"
     },
     {
       "cuando": "2026-12-17 11:00",
