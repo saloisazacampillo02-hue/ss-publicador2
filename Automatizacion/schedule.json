@@ -1544,7 +1544,8 @@
       "cuando": "2026-12-17 16:00",
       "tipo": "post7",
       "key": "p93",
-      "publicado": false
+      "publicado": true,
+      "publicado_en": "2026-12-17 16:00:56"
     },
     {
       "cuando": "2026-12-18 10:00",
