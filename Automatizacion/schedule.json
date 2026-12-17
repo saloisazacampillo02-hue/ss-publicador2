@@ -1537,7 +1537,8 @@
       "cuando": "2026-12-17 10:00",
       "tipo": "post7",
       "key": "p92",
-      "publicado": false
+      "publicado": true,
+      "publicado_en": "2026-12-17 10:00:46"
     },
     {
       "cuando": "2026-12-17 16:00",
