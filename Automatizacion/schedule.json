@@ -1615,7 +1615,8 @@
       "tipo": "historia",
       "modo": "tip",
       "archivo": "historia_sem2026-12-14_4_sab.jpg",
-      "publicado": false
+      "publicado": true,
+      "publicado_en": "2026-12-19 11:00:31"
     },
     {
       "cuando": "2026-12-20 11:00",
