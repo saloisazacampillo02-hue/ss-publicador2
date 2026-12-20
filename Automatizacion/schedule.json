@@ -1579,7 +1579,8 @@
       "cuando": "2026-12-20 10:00",
       "tipo": "post7",
       "key": "p98",
-      "publicado": false
+      "publicado": true,
+      "publicado_en": "2026-12-20 10:00:57"
     },
     {
       "cuando": "2026-12-20 16:00",
