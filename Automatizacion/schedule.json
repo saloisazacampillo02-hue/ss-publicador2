@@ -1628,6 +1628,101 @@
       "archivo": "historia_sem2026-12-14_5_dom.jpg",
       "publicado": true,
       "publicado_en": "2026-12-20 11:00:36"
+    },
+    {
+      "cuando": "2026-12-21 10:00",
+      "tipo": "post7",
+      "key": "p100",
+      "publicado": false
+    },
+    {
+      "cuando": "2026-12-21 16:00",
+      "tipo": "post7",
+      "key": "p101",
+      "publicado": false
+    },
+    {
+      "cuando": "2026-12-22 10:00",
+      "tipo": "post7",
+      "key": "p102",
+      "publicado": false
+    },
+    {
+      "cuando": "2026-12-22 16:00",
+      "tipo": "post7",
+      "key": "p103",
+      "publicado": false
+    },
+    {
+      "cuando": "2026-12-23 10:00",
+      "tipo": "post7",
+      "key": "p104",
+      "publicado": false
+    },
+    {
+      "cuando": "2026-12-23 16:00",
+      "tipo": "post7",
+      "key": "p105",
+      "publicado": false
+    },
+    {
+      "cuando": "2026-12-24 10:00",
+      "tipo": "post7",
+      "key": "p106",
+      "publicado": false
+    },
+    {
+      "cuando": "2026-12-24 16:00",
+      "tipo": "post7",
+      "key": "p107",
+      "publicado": false
+    },
+    {
+      "cuando": "2026-12-25 10:00",
+      "tipo": "post7",
+      "key": "p108",
+      "publicado": false
+    },
+    {
+      "cuando": "2026-12-25 16:00",
+      "tipo": "post7",
+      "key": "p109",
+      "publicado": false
+    },
+    {
+      "cuando": "2026-12-21 11:00",
+      "tipo": "historia",
+      "modo": "tip",
+      "archivo": "historia_sem2026-12-21_1_lun.jpg",
+      "publicado": false
+    },
+    {
+      "cuando": "2026-12-22 11:00",
+      "tipo": "historia",
+      "modo": "tip",
+      "archivo": "historia_sem2026-12-21_2_mar.jpg",
+      "publicado": false
+    },
+    {
+      "cuando": "2026-12-23 11:00",
+      "tipo": "historia",
+      "modo": "tip",
+      "archivo": "historia_sem2026-12-21_3_mie.jpg",
+      "publicado": false
+    },
+    {
+      "cuando": "2026-12-24 11:00",
+      "tipo": "historia",
+      "modo": "tip",
+      "archivo": "historia_sem2026-12-21_4_jue.jpg",
+      "publicado": false
+    },
+    {
+      "cuando": "2026-12-25 11:00",
+      "tipo": "historia",
+      "modo": "tip",
+      "archivo": "historia_sem2026-12-21_5_vie.jpg",
+      "publicado": false
     }
   ]
 }
