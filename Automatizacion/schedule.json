@@ -1666,13 +1666,13 @@
       "publicado": false
     },
     {
-      "cuando": "2026-12-24 10:00",
+      "cuando": "2026-12-26 10:00",
       "tipo": "post7",
       "key": "p106",
       "publicado": false
     },
     {
-      "cuando": "2026-12-24 16:00",
+      "cuando": "2026-12-26 16:00",
       "tipo": "post7",
       "key": "p107",
       "publicado": false
@@ -1711,7 +1711,7 @@
       "publicado": false
     },
     {
-      "cuando": "2026-12-24 11:00",
+      "cuando": "2026-12-26 11:00",
       "tipo": "historia",
       "modo": "tip",
       "archivo": "historia_sem2026-12-21_4_jue.jpg",
@@ -1722,6 +1722,19 @@
       "tipo": "historia",
       "modo": "tip",
       "archivo": "historia_sem2026-12-21_5_vie.jpg",
+      "publicado": false
+    },
+    {
+      "cuando": "2026-12-24 10:00",
+      "tipo": "post7",
+      "key": "p110",
+      "publicado": false
+    },
+    {
+      "cuando": "2026-12-24 11:00",
+      "tipo": "historia",
+      "modo": "tip",
+      "archivo": "historia_sem2026-12-21_navidad_jue.jpg",
       "publicado": false
     }
   ]

@@ -1073,7 +1073,7 @@
    "idioma": "es",
    "hash": "#UstedQuéHaría #FueroDeLactancia #Pymes #GestiónHumana #DerechoLaboral #Empresas #ssolutionscol #SSSolutions",
    "gancho": "Su auxiliar volvió de licencia hace cinco meses y usted quiere reorganizar el área en enero. ¿Usted qué haría?",
-   "caption": "Una situación que se repite en enero: la empresa quiere reorganizar un área y una de las personas está en periodo de lactancia. ¿Usted qué haría: A, B o C? Respóndanos en comentarios. La Corte Constitucional ha dicho cosas distintas sobre este tema en los últimos dos años, y el jueves le contamos un caso que lo explica."
+   "caption": "Una situación que se repite en enero: la empresa quiere reorganizar un área y una de las personas está en periodo de lactancia. ¿Usted qué haría: A, B o C? Respóndanos en comentarios. La Corte Constitucional ha dicho cosas distintas sobre este tema en los últimos dos años, y el sábado le contamos un caso que lo explica."
   },
   {
    "n": 104,
@@ -1142,6 +1142,17 @@
    "hash": "#Despido #TerminaciónDeContrato #Pymes #AsesoríaLaboral #DerechoLaboral #Empresas #ssolutionscol #SSSolutions",
    "gancho": "¿Va a terminar contratos en enero? Así revisamos un despido antes de que se firme",
    "caption": "Un despido mal hecho en enero puede terminar en reintegro, salarios atrasados e indemnizaciones. Por eso, antes de que su empresa firme una carta de terminación, revisamos el contrato, las protecciones especiales de la persona, la causa y sus pruebas, y la liquidación completa. Le entregamos la carta revisada y la ruta de pasos. Escríbanos por WhatsApp y agendamos la revisión."
+  },
+  {
+   "n": 110,
+   "when": "semana laboral 9",
+   "cubo": "Conexión",
+   "formato": "Imagen",
+   "pilar": "Laboral",
+   "idioma": "es",
+   "hash": "#FelizNavidad #Navidad #Medellín #Colombia #ssolutionscol #SSSolutions",
+   "gancho": "Feliz Navidad",
+   "caption": "Feliz Navidad. Gracias por confiar en S&S Solutions este año: por cada pregunta, cada mensaje y cada empresa que nos abrió sus puertas. Les deseamos una noche de paz junto a los suyos."
   }
  ]
 }
