@@ -1633,7 +1633,8 @@
       "cuando": "2026-12-21 10:00",
       "tipo": "post7",
       "key": "p100",
-      "publicado": false
+      "publicado": true,
+      "publicado_en": "2026-12-21 10:00:44"
     },
     {
       "cuando": "2026-12-21 16:00",
