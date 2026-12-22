@@ -1647,7 +1647,8 @@
       "cuando": "2026-12-22 10:00",
       "tipo": "post7",
       "key": "p102",
-      "publicado": false
+      "publicado": true,
+      "publicado_en": "2026-12-22 10:01:03"
     },
     {
       "cuando": "2026-12-22 16:00",
