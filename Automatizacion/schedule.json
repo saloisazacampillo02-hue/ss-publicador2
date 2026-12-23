@@ -1661,7 +1661,8 @@
       "cuando": "2026-12-23 10:00",
       "tipo": "post7",
       "key": "p104",
-      "publicado": false
+      "publicado": true,
+      "publicado_en": "2026-12-23 10:00:51"
     },
     {
       "cuando": "2026-12-23 16:00",
